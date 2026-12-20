@@ -53,7 +53,34 @@ An ASP.NET Core Web API for managing an art gallery: art pieces, categories, cus
 
 ```
 WebApplication1/
-├──
+├── Controllers/
+│   ├── ArtPiecesController.cs
+│   ├── CategoryController.cs
+│   ├── CustomerController.cs
+│   └── LoyaltyCardController.cs
+├── appdbcontext/
+│   └── Appcontext.cs            # EF Core DbContext and relationships
+├── models/
+│   ├── artpieces.cs
+│   ├── Category.cs
+│   ├── customer.cs
+│   └── loyaltycard.cs
+├── Repos/
+│   ├── interfaces/              # Repository contracts
+│   └── implmentation/
+│       ├── GenaricRepo.cs       # Generic repository
+│       ├── ArtRepo.cs
+│       ├── CatRepo.cs
+│       ├── CusRepo.cs
+│       └── LoyalRepo.cs
+├── Migrations/                  # EF Core migrations
+├── Properties/
+│   └── launchSettings.json
+├── Program.cs                   # Entry point and dependency injection
+├── appsettings.json
+├── appsettings.Development.json
+└── WebApplication1.csproj
+```
 
 ## 👤 Developer
 
