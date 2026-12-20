@@ -54,3 +54,9 @@ An ASP.NET Core Web API for managing an art gallery: art pieces, categories, cus
 ```
 WebApplication1/
 ├──
+
+## 👤 Developer
+
+**Nour Mohamed**
+
+- GitHub: [@noursaicoo](https://github.com/noursaicoo)
